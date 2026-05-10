@@ -1,0 +1,3618 @@
+{
+  "KD1": {
+    "0101": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0102": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0103": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0104": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0105": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0106": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0107": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0108": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0109": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0110": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0201": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0202": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0203": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0204": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0205": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0206": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0207": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0208": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0209": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0210": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0301": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0302": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0303": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0304": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0305": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0306": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0307": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0308": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0309": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0310": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0401": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0402": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0403": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0404": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0405": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0406": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0407": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0408": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0409": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0410": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0501": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0502": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0503": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0504": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0505": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0506": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0507": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0508": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0509": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0510": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0601": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0602": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0603": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0604": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0605": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0606": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0607": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0608": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0609": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0610": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0701": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0702": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0703": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0704": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0705": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0706": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0707": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0708": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0709": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0710": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0801": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0802": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0803": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0804": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0805": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0806": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0807": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0808": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0809": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0810": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0901": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0902": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0903": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0904": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0905": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0906": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0907": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0908": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0909": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0910": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    }
+  },
+  "KD2": {
+    "0101": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0102": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0103": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0104": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0105": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0106": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0107": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0108": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0109": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0110": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0201": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0202": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0203": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0204": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0205": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0206": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0207": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0208": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0209": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0210": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0301": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0302": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0303": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0304": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0305": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0306": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0307": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0308": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0309": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0310": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0401": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0402": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0403": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0404": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0405": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0406": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0407": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0408": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0409": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0410": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0501": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0502": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0503": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0504": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0505": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0506": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0507": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0508": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0509": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0510": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0601": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0602": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0603": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0604": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0605": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0606": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0607": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0608": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0609": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0610": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0701": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0702": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0703": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0704": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0705": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0706": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0707": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0708": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0709": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0710": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0801": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0802": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0803": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0804": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0805": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0806": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0807": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0808": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0809": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0810": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0901": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0902": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0903": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0904": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0905": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0906": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0907": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0908": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0909": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0910": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    }
+  },
+  "KD3": {
+    "0101": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0102": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0103": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0104": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0105": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0106": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0107": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0108": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0109": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0110": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0201": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0202": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0203": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0204": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0205": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0206": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0207": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0208": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0209": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0210": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0301": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0302": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0303": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0304": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0305": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0306": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0307": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0308": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0309": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0310": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0401": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0402": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0403": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0404": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0405": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0406": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0407": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0408": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0409": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0410": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0501": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0502": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0503": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0504": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0505": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0506": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0507": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0508": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0509": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0510": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0601": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0602": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0603": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0604": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0605": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0606": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0607": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0608": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0609": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0610": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0701": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0702": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0703": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0704": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0705": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0706": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0707": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0708": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0709": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0710": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0801": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0802": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0803": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0804": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0805": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0806": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0807": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0808": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0809": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0810": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0901": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0902": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0903": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0904": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0905": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0906": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0907": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0908": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0909": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0910": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    }
+  },
+  "KNG1": {
+    "0101": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0102": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0103": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0104": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0105": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0106": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0107": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0108": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0109": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0110": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0201": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0202": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0203": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0204": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0205": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0206": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0207": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0208": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0209": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0210": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0301": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0302": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0303": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0304": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0305": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0306": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0307": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0308": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0309": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0310": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0401": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0402": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0403": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0404": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0405": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0406": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0407": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0408": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0409": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0410": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0501": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0502": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0503": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0504": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0505": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0506": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0507": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0508": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0509": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0510": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0601": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0602": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0603": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0604": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0605": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0606": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0607": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0608": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0609": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0610": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0701": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0702": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0703": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0704": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0705": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0706": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0707": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0708": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0709": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0710": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0801": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0802": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0803": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0804": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0805": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0806": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0807": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0808": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0809": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0810": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0901": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0902": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0903": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0904": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0905": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0906": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0907": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0908": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0909": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0910": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    }
+  },
+  "KNG2": {
+    "0101": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0102": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0103": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0104": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0105": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0106": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0107": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0108": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0109": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0110": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0201": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0202": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0203": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0204": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0205": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0206": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0207": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0208": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0209": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0210": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0301": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0302": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0303": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0304": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0305": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0306": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0307": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0308": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0309": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0310": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0401": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0402": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0403": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0404": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0405": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0406": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0407": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0408": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0409": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0410": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0501": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0502": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0503": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0504": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0505": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0506": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0507": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0508": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0509": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0510": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0601": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0602": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0603": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0604": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0605": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0606": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0607": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0608": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0609": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0610": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0701": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0702": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0703": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0704": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0705": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0706": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0707": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0708": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0709": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0710": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0801": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0802": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0803": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0804": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0805": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0806": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0807": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0808": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0809": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0810": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0901": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0902": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0903": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0904": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0905": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0906": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0907": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0908": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0909": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0910": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    }
+  },
+  "KNG3": {
+    "0101": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0102": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0103": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0104": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0105": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0106": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0107": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0108": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0109": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0110": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0201": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0202": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0203": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0204": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0205": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0206": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0207": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0208": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0209": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0210": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0301": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0302": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0303": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0304": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0305": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0306": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0307": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0308": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0309": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0310": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0401": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0402": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0403": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0404": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0405": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0406": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0407": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0408": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0409": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0410": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0501": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0502": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0503": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0504": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0505": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0506": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0507": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0508": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0509": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0510": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0601": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0602": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0603": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0604": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0605": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0606": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0607": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0608": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0609": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0610": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0701": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0702": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0703": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0704": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0705": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0706": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0707": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0708": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0709": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0710": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0801": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0802": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0803": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0804": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0805": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0806": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0807": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0808": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0809": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0810": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0901": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0902": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0903": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0904": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0905": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0906": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0907": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0908": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0909": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0910": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    }
+  },
+  "KI1": {
+    "0101": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0102": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0103": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0104": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0105": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0106": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0107": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0108": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0109": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0110": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0201": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0202": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0203": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0204": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0205": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0206": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0207": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0208": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0209": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0210": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0301": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0302": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0303": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0304": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0305": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0306": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0307": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0308": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0309": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0310": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0401": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0402": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0403": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0404": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0405": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0406": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0407": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0408": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0409": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0410": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0501": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0502": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0503": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0504": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0505": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0506": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0507": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0508": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0509": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0510": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0601": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0602": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0603": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0604": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0605": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0606": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0607": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0608": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0609": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0610": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0701": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0702": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0703": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0704": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0705": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0706": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0707": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0708": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0709": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0710": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0801": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0802": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0803": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0804": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0805": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0806": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0807": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0808": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0809": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0810": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0901": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0902": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0903": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0904": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0905": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0906": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0907": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0908": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0909": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0910": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    }
+  },
+  "KI2": {
+    "0101": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0102": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0103": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0104": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0105": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0106": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0107": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0108": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0109": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0110": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0201": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0202": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0203": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0204": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0205": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0206": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0207": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0208": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0209": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0210": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0301": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0302": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0303": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0304": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0305": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0306": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0307": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0308": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0309": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0310": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0401": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0402": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0403": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0404": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0405": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0406": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0407": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0408": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0409": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0410": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0501": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0502": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0503": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0504": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0505": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0506": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0507": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0508": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0509": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0510": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0601": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0602": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0603": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0604": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0605": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0606": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0607": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0608": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0609": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0610": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0701": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0702": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0703": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0704": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0705": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0706": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0707": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0708": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0709": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0710": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0801": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0802": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0803": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0804": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0805": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0806": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0807": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0808": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0809": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0810": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0901": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0902": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0903": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0904": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0905": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0906": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0907": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0908": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0909": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    },
+    "0910": {
+      "credits": 150,
+      "creditsClaimed": false,
+      "registeredEmail": null
+    }
+  }
+}

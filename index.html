@@ -1,0 +1,784 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>MIM - Maid in Minutes</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/@phosphor-icons/web"></script>
+  <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div id="app" class="app-container">
+
+    <!-- LOGIN SCREEN -->
+    <!-- SPLASH SCREEN -->
+    <section id="screen-splash" class="screen active">
+      <div class="splash-screen">
+        <div class="splash-logo-container">
+          <div class="splash-glow"></div>
+          <img src="logo.png" class="app-logo" alt="MIM Logo">
+        </div>
+
+        <div class="splash-text-container">
+          <div class="splash-text-mim">
+            <span>M</span><span>I</span><span>M</span>
+          </div>
+          <div class="splash-text-full">
+            Maid in Minutes
+          </div>
+        </div>
+
+        <div class="splash-loading-bar">
+          <div class="splash-loading-progress"></div>
+        </div>
+    </section>
+
+    <!-- ONBOARDING / LANDING SCREEN -->
+    <section id="screen-landing" class="screen">
+      <div class="screen-inner">
+        <div class="onboarding-container">
+          <div class="onboarding-hero">
+            <img src="logo.png" alt="MIM Logo"
+              style="width: 140px; height: 140px; object-fit: cover; border-radius: 32px; box-shadow: 0 10px 30px rgba(14, 165, 233, 0.2); margin-bottom: 24px;">
+            <h2
+              style="color: var(--primary-dark); font-size: 2.5rem; letter-spacing: -1px; text-shadow: 0 2px 4px rgba(0,0,0,0.1);">
+              MIM</h2>
+            <p style="font-weight: 500; color: var(--primary);">Maid in Minutes</p>
+          </div>
+
+          <div class="onboarding-content">
+            <h2>Spotless home, effortlessly.</h2>
+            <p>We connect you with top-rated, professional maids in your area. Enjoy a clean home without the hassle.
+            </p>
+
+            <div class="features-list">
+              <div class="feature-item">
+                <div class="feature-icon"><i class="ph-bold ph-shield-check"></i></div>
+                <span>Verified Professionals</span>
+              </div>
+              <div class="feature-item">
+                <div class="feature-icon"><i class="ph-bold ph-lightning"></i></div>
+                <span>Instant Booking</span>
+              </div>
+              <div class="feature-item">
+                <div class="feature-icon"><i class="ph-bold ph-credit-card"></i></div>
+                <span>Secure Payments</span>
+              </div>
+            </div>
+
+            <div class="onboarding-actions">
+              <button class="btn btn-primary full-width shadow btn-large" onclick="navigate('screen-login')">Continue
+                for Free</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LOGIN SCREEN -->
+    <section id="screen-login" class="screen">
+      <div class="screen-inner">
+        <div class="login-container">
+          <div class="login-header">
+            <div class="logo-icon" style="background: transparent; padding: 0; box-shadow: 0 4px 10px rgba(0,0,0,0.1);">
+              <img src="logo.png" class="app-logo" alt="MIM Logo"></div>
+            <h1>MIM</h1>
+            <p>Login or create an account</p>
+          </div>
+
+          <div class="login-tabs">
+            <button class="tab-btn active" id="tab-login" onclick="switchLoginMode('login')">Sign In</button>
+            <button class="tab-btn" id="tab-signup" onclick="switchLoginMode('signup')">Sign Up</button>
+          </div>
+
+          <div class="login-form">
+            <div class="input-group">
+              <i class="ph ph-envelope"></i>
+              <input type="email" id="login-email" placeholder="Email Address">
+            </div>
+
+            <div class="input-group mt-3" id="login-password-container">
+              <i class="ph ph-lock"></i>
+              <input type="password" id="login-password" placeholder="Password">
+            </div>
+
+            <button class="btn btn-primary full-width shadow mt-4" id="btn-login-submit"
+              onclick="submitAuth()">Login</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- OTP SCREEN -->
+    <section id="screen-otp" class="screen">
+      <div class="screen-inner">
+        <header class="sub-header">
+          <button class="icon-btn" onclick="navigate('screen-login')"><i class="ph ph-caret-left"></i></button>
+          <h2>Verification</h2>
+          <div style="width: 40px;"></div>
+        </header>
+        <div class="login-container" style="padding-top: 20px;">
+          <div class="login-header">
+            <div class="logo-icon" style="background: var(--success-light); color: var(--success);"><i
+                class="ph-fill ph-shield-check"></i></div>
+            <h2 style="font-size: 1.5rem; margin-bottom: 8px;">Enter OTP</h2>
+            <p id="otp-message">We have sent an OTP to your email.</p>
+          </div>
+
+          <div class="otp-inputs">
+            <input type="text" maxlength="1" class="otp-box">
+            <input type="text" maxlength="1" class="otp-box">
+            <input type="text" maxlength="1" class="otp-box">
+            <input type="text" maxlength="1" class="otp-box">
+          </div>
+
+          <button class="btn btn-primary full-width shadow mt-4" onclick="verifyOTP()">Verify & Continue</button>
+
+          <div class="login-links" style="justify-content: center;">
+            <a href="#" onclick="sendOTP()">Resend OTP</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROFILE CREATION SCREEN -->
+    <section id="screen-profile" class="screen">
+      <div class="screen-inner">
+        <header class="sub-header">
+          <div style="width: 40px;"></div>
+          <h2>Create Profile</h2>
+          <div style="width: 40px;"></div>
+        </header>
+        <div class="login-container" style="padding-top: 20px;">
+          <div class="login-header">
+            <div class="logo-icon" style="background: var(--primary-light); color: var(--primary);"><i
+                class="ph-fill ph-user-circle"></i></div>
+            <h2 style="font-size: 1.5rem; margin-bottom: 8px;">Welcome!</h2>
+            <p>Please tell us a bit about yourself.</p>
+          </div>
+
+          <div class="login-form">
+            <div class="input-group" style="margin-bottom: 16px;">
+              <i class="ph ph-user"></i>
+              <input type="text" id="profile-name" placeholder="Full Name">
+            </div>
+            <div class="input-group" style="margin-bottom: 16px;">
+              <i class="ph ph-calendar"></i>
+              <input type="number" id="profile-age" placeholder="Age">
+            </div>
+            <div class="input-group" style="margin-bottom: 16px;">
+              <i class="ph ph-briefcase"></i>
+              <select id="profile-role" onchange="toggleMaidFields()"
+                style="width: 100%; border: none; outline: none; background: transparent; font-size: 1rem; color: var(--text); padding-right: 10px;">
+                <option value="user">I am looking for a Maid</option>
+                <option value="maid">I am a Maid</option>
+              </select>
+              <div id="maid-details" style="display: none; margin-top: 12px;">
+                <div class="input-group" style="margin-bottom: 12px; background: transparent;">
+                  <i class="ph ph-gender-intersex"></i>
+                  <select id="maid-gender"
+                    style="width: 100%; border: none; outline: none; background: transparent; font-size: 1rem; color: var(--text);">
+                    <option value="" disabled selected>Gender</option>
+                    <option value="Male">Male</option>
+                    <option value="Female">Female</option>
+                    <option value="Other">Other</option>
+                  </select>
+                </div>
+                <div class="input-group" style="background: transparent;">
+                  <i class="ph ph-list"></i>
+                  <input type="text" id="maid-skills" placeholder="Skills (comma separated) e.g., Cleaning, Cooking">
+                </div>
+              </div>
+            </div>
+            <!-- Tower & Flat (customers only) -->
+            <div id="customer-flat-fields">
+              <div class="input-group" style="margin-bottom: 16px;">
+                <i class="ph ph-buildings"></i>
+                <select id="profile-building"
+                  style="width: 100%; border: none; outline: none; background: transparent; font-size: 1rem; color: var(--text);">
+                  <option value="">Select Tower / Building</option>
+                  <option>KD1</option><option>KD2</option><option>KD3</option>
+                  <option>KNG1</option><option>KNG2</option><option>KNG3</option>
+                  <option>KI1</option><option>KI2</option>
+                </select>
+              </div>
+              <div class="input-group" style="margin-bottom: 16px;">
+                <i class="ph ph-door"></i>
+                <input type="text" id="profile-flatno" placeholder="4-Digit Flat No. (e.g. 0301)" maxlength="4"
+                  oninput="this.value=this.value.replace(/\D/g,'')"
+                  style="width:100%;border:none;outline:none;background:transparent;font-size:1rem;color:var(--text);">
+              </div>
+            </div>
+            <div class="input-group" style="margin-bottom: 16px;">
+              <i class="ph ph-lock"></i>
+              <input type="password" id="profile-password" placeholder="Create a Password">
+            </div>
+            <div class="input-group">
+              <i class="ph ph-ticket"></i>
+              <input type="text" id="profile-referral" placeholder="Referral Code (Optional)">
+            </div>
+
+            <button class="btn btn-primary full-width shadow mt-4" onclick="saveProfile()">Complete Profile</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TOWER & FLAT SCREEN (replaces old location screen) -->
+    <section id="screen-location" class="screen">
+      <div class="screen-inner">
+        <header class="sub-header">
+          <div style="width: 40px;"></div>
+          <h2>Your Building</h2>
+          <div style="width: 40px;"></div>
+        </header>
+
+        <div class="location-container">
+          <div class="location-hero-icon">
+            <i class="ph-bold ph-buildings"></i>
+          </div>
+
+          <h2>Select your Tower &amp; Flat</h2>
+          <p>We use this to match you with nearby maids and assign your free credits.</p>
+
+          <div class="location-input-wrapper" style="margin-bottom: 14px;">
+            <i class="ph ph-buildings"></i>
+            <select id="loc-building"
+              style="width:100%;border:none;outline:none;background:transparent;font-size:1rem;color:var(--text);">
+              <option value="">— Select Tower / Building —</option>
+              <option>KD1</option><option>KD2</option><option>KD3</option>
+              <option>KNG1</option><option>KNG2</option><option>KNG3</option>
+              <option>KI1</option><option>KI2</option>
+            </select>
+          </div>
+
+          <div class="location-input-wrapper" style="margin-bottom: 24px;">
+            <i class="ph ph-door"></i>
+            <input type="text" id="loc-flatno" placeholder="4-Digit Flat No. (e.g. 0301)" maxlength="4"
+              oninput="this.value=this.value.replace(/\D/g,'')">
+          </div>
+
+          <!-- Live preview -->
+          <div id="loc-preview" style="display:none;background:var(--primary-light);color:var(--primary-dark);
+            border-radius:var(--radius-sm);padding:12px 16px;margin-bottom:20px;font-weight:600;font-size:0.9rem;">
+            <i class="ph-fill ph-house-line"></i> <span id="loc-preview-text"></span>
+          </div>
+
+          <div style="flex: 1;"></div>
+
+          <button class="btn btn-primary full-width shadow btn-large" onclick="saveLocation()">Continue</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOME SCREEN -->
+    <section id="screen-home" class="screen">
+      <div class="screen-inner">
+        <header class="home-header">
+          <div class="user-info" onclick="navigate('screen-profile-settings')" style="cursor: pointer;">
+            <img src="https://i.pravatar.cc/150?img=68" alt="User" class="avatar">
+            <div>
+              <p class="greeting">Hi, User 👋</p>
+              <div class="location">
+                <i class="ph-fill ph-buildings"></i>
+                <span id="user-location-display">—</span>
+              </div>
+            </div>
+          </div>
+          <div class="header-actions" style="display: flex; align-items: center; gap: 12px;">
+            <div id="home-points-badge" class="points-badge" onclick="navigate('screen-wallet')"
+              style="background: rgba(255,255,255,0.2); padding: 6px 12px; border-radius: 20px; font-weight: 600; cursor: pointer; display: flex; align-items: center; gap: 4px;">
+              <i class="ph-fill ph-coin" style="color: #fbbf24;"></i> <span id="home-points-display">150</span>
+            </div>
+            <button class="icon-btn" onclick="navigate('screen-profile-settings')" title="Settings"><i
+                class="ph ph-gear"></i></button>
+          </div>
+        </header>
+
+        <div class="banner">
+          <div class="banner-content">
+            <h2>Spotless home, effortlessly.</h2>
+            <p>Book professional maids in minutes.</p>
+          </div>
+          <img src="https://illustrations.popsy.co/amber/home-cleaning.svg" alt="Cleaning illustration"
+            class="banner-img">
+        </div>
+
+        <div class="section-title" id="customer-services-title">
+          <h3>Our Services</h3>
+        </div>
+
+        <div class="services-grid" id="customer-services-grid">
+          <div class="service-card" onclick="selectCategory('Cleaning')">
+            <div class="icon-wrapper blue"><i class="ph-fill ph-broom"></i></div>
+            <span>Cleaning</span>
+          </div>
+          <div class="service-card" onclick="selectCategory('Cooking')">
+            <div class="icon-wrapper orange"><i class="ph-fill ph-cooking-pot"></i></div>
+            <span>Cooking</span>
+          </div>
+          <div class="service-card" onclick="selectCategory('Laundry')">
+            <div class="icon-wrapper purple"><i class="ph-fill ph-t-shirt"></i></div>
+            <span>Laundry</span>
+          </div>
+          <div class="service-card" onclick="selectCategory('Utensils')">
+            <div class="icon-wrapper green"><i class="ph-fill ph-drop"></i></div>
+            <span>Utensils</span>
+          </div>
+        </div>
+
+        <div class="card" id="donation-card" style="margin-top: 24px; padding: 20px; text-align: center; background: linear-gradient(135deg, #fff1f2 0%, #ffe4e6 100%); margin-bottom: 24px;">
+          <i class="ph-fill ph-heart" style="font-size: 2.5rem; color: #ef4444; margin-bottom: 12px;"></i>
+          <h3 style="margin-bottom: 8px;">Support Our Community</h3>
+          <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 16px;">Help us provide better facilities and benefits for our hardworking maids.</p>
+          <button class="btn btn-secondary full-width" onclick="navigate('screen-donate')" style="background: #ef4444; color: white; border: none;">Donate Now</button>
+        </div>
+
+        <div class="bottom-bar" id="customer-bottom-bar">
+          <button class="btn btn-primary full-width shadow" onclick="navigate('screen-service')">Book a Service
+            Now</button>
+        </div>
+
+        <div id="maid-portal-access" style="display: none; text-align: center; margin-top: 40px; padding: 0 20px;">
+          <i class="ph-fill ph-storefront" style="font-size: 4rem; color: var(--primary); margin-bottom: 16px;"></i>
+          <h3 style="margin-bottom: 8px;">You are registered as a Maid</h3>
+          <p style="color: var(--text-muted); margin-bottom: 24px;">Manage your jobs, earnings, and availability from
+            your dedicated partner dashboard.</p>
+          <button class="btn btn-primary full-width shadow btn-large" onclick="window.location.href='maids.html'">Go to
+            Maid Portal</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICE INPUT SCREEN -->
+    <section id="screen-service" class="screen">
+      <div class="screen-inner">
+        <header class="sub-header">
+          <button class="icon-btn" onclick="navigate('screen-home')"><i class="ph ph-caret-left"></i></button>
+          <h2>Customize Service</h2>
+          <div style="width: 40px;"></div>
+        </header>
+
+        <div class="content-scroll">
+          <div class="card form-card">
+            <div class="form-row">
+              <div class="form-label">
+                <h3><i class="ph ph-door"></i> Number of Rooms</h3>
+                <p>Bedrooms, living rooms, etc.</p>
+              </div>
+              <div class="stepper">
+                <button onclick="updateCount('rooms', -1)"><i class="ph ph-minus"></i></button>
+                <span id="rooms-count">1</span>
+                <button onclick="updateCount('rooms', 1)"><i class="ph ph-plus"></i></button>
+              </div>
+            </div>
+
+            <div class="divider"></div>
+
+            <div class="form-row">
+              <div class="form-label">
+                <h3><i class="ph ph-users"></i> Number of People</h3>
+                <p>Adults and children</p>
+              </div>
+              <div class="stepper">
+                <button onclick="updateCount('people', -1)"><i class="ph ph-minus"></i></button>
+                <span id="people-count">1</span>
+                <button onclick="updateCount('people', 1)"><i class="ph ph-plus"></i></button>
+              </div>
+            </div>
+          </div>
+
+          <div class="section-title mt-4">
+            <h3>Add-on Services</h3>
+          </div>
+
+          <div class="card services-list">
+            <label class="toggle-row">
+              <div class="toggle-label">
+                <div class="icon-wrapper small blue"><i class="ph-fill ph-broom"></i></div>
+                <span>Deep Cleaning</span>
+              </div>
+              <input type="checkbox" id="service-cleaning" checked onchange="calculatePrice()">
+              <span class="toggle-slider"></span>
+            </label>
+
+            <div class="divider"></div>
+
+            <label class="toggle-row">
+              <div class="toggle-label">
+                <div class="icon-wrapper small orange"><i class="ph-fill ph-cooking-pot"></i></div>
+                <span>Cooking Meals</span>
+              </div>
+              <input type="checkbox" id="service-cooking" onchange="calculatePrice()">
+              <span class="toggle-slider"></span>
+            </label>
+
+            <div class="divider"></div>
+
+            <label class="toggle-row">
+              <div class="toggle-label">
+                <div class="icon-wrapper small purple"><i class="ph-fill ph-t-shirt"></i></div>
+                <span>Laundry & Ironing</span>
+              </div>
+              <input type="checkbox" id="service-laundry" onchange="calculatePrice()">
+              <span class="toggle-slider"></span>
+            </label>
+          </div>
+        </div>
+
+        <div class="bottom-bar dual">
+          <div class="price-preview">
+            <span class="label">Estimated Total</span>
+            <span class="value" id="live-price">₹130</span>
+          </div>
+          <button class="btn btn-primary" onclick="navigate('screen-price')">Continue</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICE SCREEN -->
+    <section id="screen-price" class="screen">
+      <div class="screen-inner">
+        <header class="sub-header">
+          <button class="icon-btn" onclick="navigate('screen-service')"><i class="ph ph-caret-left"></i></button>
+          <h2>Price Breakdown</h2>
+          <div style="width: 40px;"></div>
+        </header>
+
+        <div class="content-scroll">
+          <div class="receipt-card">
+            <div class="receipt-header">
+              <h3>Invoice Summary</h3>
+              <span class="date" id="receipt-date">Today</span>
+            </div>
+
+            <div class="receipt-items">
+              <div class="item">
+                <span>Rooms (<span id="receipt-rooms">1</span> × ₹50)</span>
+                <span id="price-rooms">₹50</span>
+              </div>
+              <div class="item">
+                <span>People (<span id="receipt-people">1</span> × ₹10)</span>
+                <span id="price-people">₹10</span>
+              </div>
+              <div class="item" id="item-cleaning">
+                <span>Deep Cleaning</span>
+                <span>₹60</span>
+              </div>
+              <div class="item" id="item-cooking" style="display: none;">
+                <span>Cooking</span>
+                <span>₹80</span>
+              </div>
+              <div class="item" id="item-laundry" style="display: none;">
+                <span>Laundry</span>
+                <span>₹40</span>
+              </div>
+            </div>
+
+            <div class="divider dashed"></div>
+
+            <div class="item platform-fee">
+              <span>Platform Fee <i class="ph ph-info"></i></span>
+              <span>₹20</span>
+            </div>
+
+            <div class="divider dashed"></div>
+
+            <div class="receipt-total">
+              <span>Total Amount</span>
+              <span id="total-price" class="highlight">₹130</span>
+            </div>
+          </div>
+
+          <div class="info-alert">
+            <i class="ph ph-shield-check"></i>
+            <p>100% secure payment. No hidden charges.</p>
+          </div>
+        </div>
+
+        <div class="bottom-bar">
+          <button class="btn btn-primary full-width shadow" onclick="loadMaids()">Find Maids</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- MAIDS SELECTION SCREEN -->
+    <section id="screen-maids" class="screen">
+      <div class="screen-inner">
+        <header class="sub-header">
+          <button class="icon-btn" onclick="navigate('screen-price')"><i class="ph ph-caret-left"></i></button>
+          <h2>Select a Maid</h2>
+          <div style="width: 40px;"></div>
+        </header>
+
+        <div class="content-scroll">
+          <div id="loading-state" class="loading-container">
+            <div class="spinner"></div>
+            <p>Finding the best maids near you...</p>
+          </div>
+
+          <div id="maids-list" class="maids-list" style="display: none;">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BOOKING SCREEN -->
+    <section id="screen-booking" class="screen">
+      <div class="screen-inner">
+        <header class="sub-header">
+          <button class="icon-btn" onclick="navigate('screen-maids')"><i class="ph ph-caret-left"></i></button>
+          <h2>Confirm Booking</h2>
+          <div style="width: 40px;"></div>
+        </header>
+
+        <div class="content-scroll">
+          <div class="selected-maid-card mb-4" id="selected-maid-preview">
+            <!-- Populated by JS -->
+          </div>
+
+          <div class="card" style="padding:20px;margin-bottom:16px">
+            <div class="detail-row">
+              <span class="text-muted">Service</span>
+              <strong id="booking-service-label">Cleaning</strong>
+            </div>
+            <div class="divider"></div>
+            <div class="detail-row">
+              <span class="text-muted">Total</span>
+              <strong class="highlight" id="booking-total-label">₹0</strong>
+            </div>
+            <div class="divider"></div>
+            <div class="detail-row">
+              <span class="text-muted">Your Flat</span>
+              <strong id="booking-flat-label">—</strong>
+            </div>
+          </div>
+
+          <div class="info-alert">
+            <i class="ph ph-lightning"></i>
+            <p>Your request will be sent immediately. A nearby maid will accept it.</p>
+          </div>
+        </div>
+
+        <div class="bottom-bar">
+          <button class="btn btn-primary full-width shadow" onclick="confirmBooking()">Send Request Now</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- CUSTOMER WORK IN PROGRESS SCREEN -->
+    <section id="screen-work-customer" class="screen">
+      <div class="screen-inner" style="background:#f1f5f9">
+        <div style="background:linear-gradient(135deg,#0ea5e9,#0284c7);padding:40px 24px 80px;border-bottom-left-radius:32px;border-bottom-right-radius:32px;color:#fff;text-align:center">
+          <div style="font-size:3rem;margin-bottom:12px">🧹</div>
+          <h2 style="color:#fff;font-size:1.4rem;margin-bottom:6px" id="wc-status-title">Finding your maid...</h2>
+          <p style="opacity:0.85;font-size:0.88rem" id="wc-status-sub">Please wait while a maid accepts your request</p>
+        </div>
+
+        <!-- OTP Card (shown when accepted) -->
+        <div id="wc-otp-card" style="display:none;background:#fff;border-radius:20px;box-shadow:0 8px 32px rgba(0,0,0,0.1);margin:-44px 20px 20px;position:relative;z-index:2;padding:28px;text-align:center">
+          <p style="font-size:0.8rem;color:#64748b;font-weight:600;text-transform:uppercase;letter-spacing:0.08em;margin-bottom:8px">Your Completion OTP</p>
+          <div id="wc-otp-display" style="font-size:3.5rem;font-weight:900;letter-spacing:16px;color:#0ea5e9;margin:8px 0">----</div>
+          <p style="font-size:0.82rem;color:#64748b">Show this to your maid when the work is done</p>
+        </div>
+
+        <!-- Pending card -->
+        <div id="wc-pending-card" style="background:#fff;border-radius:20px;box-shadow:0 8px 32px rgba(0,0,0,0.1);margin:-44px 20px 20px;position:relative;z-index:2;padding:28px;text-align:center">
+          <div style="width:48px;height:48px;border:4px solid #e2e8f0;border-top-color:#0ea5e9;border-radius:50%;animation:spin 1s linear infinite;margin:0 auto 16px"></div>
+          <p style="font-weight:600;color:#1e293b">Looking for an available maid...</p>
+          <p style="font-size:0.82rem;color:#64748b;margin-top:4px">This usually takes 1-3 minutes</p>
+        </div>
+
+        <div style="margin:0 20px">
+          <div class="card" style="padding:20px;margin-bottom:16px" id="wc-job-details">
+            <div class="detail-row"><span class="text-muted">Services</span><strong id="wc-services">—</strong></div>
+            <div class="divider"></div>
+            <div class="detail-row"><span class="text-muted">Amount</span><strong class="highlight" id="wc-price">—</strong></div>
+            <div class="divider"></div>
+            <div class="detail-row"><span class="text-muted">Maid</span><strong id="wc-maid-name">Searching...</strong></div>
+          </div>
+        </div>
+
+        <div style="text-align:center;margin-top:16px">
+          <button class="btn" style="background:none;color:#64748b;text-decoration:underline;font-size:0.85rem" onclick="navigate('screen-home')">Back to Home</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROFILE SETTINGS SCREEN -->
+    <section id="screen-profile-settings" class="screen">
+      <div class="screen-inner">
+        <header class="sub-header">
+          <button class="icon-btn" onclick="navigate('screen-home')"><i class="ph-bold ph-arrow-left"></i></button>
+          <h2>Edit Profile</h2>
+          <div style="width: 40px;"></div>
+        </header>
+
+        <div class="content-scroll">
+          <div style="text-align: center; margin-bottom: 24px;">
+            <img src="https://i.pravatar.cc/150?img=68" alt="User"
+              style="width: 100px; height: 100px; border-radius: 50%; margin-bottom: 16px;">
+            <p id="settings-email" class="text-muted"></p>
+          </div>
+
+          <div class="card" style="margin-bottom: 24px;">
+            <div class="input-group" style="margin-bottom: 12px; background: transparent;">
+              <i class="ph ph-user"></i>
+              <input type="text" id="settings-name" placeholder="Full Name">
+            </div>
+            <div class="input-group" style="margin-bottom: 0; background: transparent;">
+              <i class="ph ph-calendar"></i>
+              <input type="number" id="settings-age" placeholder="Age">
+            </div>
+          </div>
+
+          <div id="profile-wallet-card" class="card" style="margin-bottom: 24px; padding: 20px; text-align: center;">
+            <h3 style="margin-bottom: 8px;">My Wallet</h3>
+            <div style="font-size: 2rem; font-weight: 700; color: var(--text-main); margin-bottom: 16px;">
+              <i class="ph-fill ph-coin" style="color: #fbbf24;"></i> <span id="profile-points">1000</span>
+            </div>
+            <button class="btn btn-secondary full-width shadow" onclick="navigate('screen-wallet')">Buy Points</button>
+          </div>
+
+          <div class="card" style="margin-bottom: 24px; padding: 20px;">
+            <h3 style="margin-bottom: 8px;"><i class="ph-fill ph-gift" style="color: var(--primary);"></i> Refer & Earn
+            </h3>
+            <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 16px;">Get 150 points for every friend
+              who signs up using your code.</p>
+            <div style="display: flex; gap: 8px;">
+              <input type="text" id="referral-code-display" readonly
+                style="flex: 1; padding: 10px; border-radius: var(--radius-sm); border: 1px dashed var(--primary); background: var(--primary-light); color: var(--primary); font-weight: 700; text-align: center; outline: none;">
+              <button class="btn btn-primary shadow" onclick="copyReferralCode()"><i
+                  class="ph-bold ph-copy"></i></button>
+            </div>
+          </div>
+
+          <button class="btn btn-primary full-width shadow" onclick="updateProfileSettings()">Save Changes</button>
+
+          <button class="btn full-width mt-4"
+            style="background: var(--surface); color: var(--text-main); border: 1px solid var(--border);"
+            onclick="logout()">Log Out</button>
+          <button class="btn full-width mt-4" style="background: #fef2f2; color: #ef4444;"
+            onclick="deleteAccount()">Delete Account</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- SUCCESS SCREEN -->
+    <section id="screen-success" class="screen">
+      <div class="screen-inner">
+        <div class="success-content">
+          <div class="success-icon-wrapper">
+            <div class="success-circle">
+              <i class="ph-bold ph-check"></i>
+            </div>
+          </div>
+          <h2>Booking Confirmed!</h2>
+          <p>Your maid has been successfully scheduled. We have sent the details to your phone.</p>
+
+          <div class="booking-details-card">
+            <div class="detail-row">
+              <span class="text-muted">Booking ID</span>
+              <strong>#MIM-84920</strong>
+            </div>
+            <div class="divider"></div>
+            <div class="detail-row">
+              <span class="text-muted">Date & Time</span>
+              <strong>Mon, 12th • 08:00 AM</strong>
+            </div>
+            <div class="divider"></div>
+            <div class="detail-row">
+              <span class="text-muted">Total Paid</span>
+              <strong class="highlight" id="success-price">₹130</strong>
+            </div>
+          </div>
+
+          <button class="btn btn-primary full-width mt-4" onclick="navigate('screen-home', true)">Back to Home</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- WALLET SCREEN -->
+    <section id="screen-wallet" class="screen">
+      <div class="screen-inner">
+        <header class="sub-header">
+          <button class="icon-btn" onclick="navigate('screen-home')"><i class="ph-bold ph-arrow-left"></i></button>
+          <h2>Buy Points</h2>
+          <div style="width: 40px;"></div>
+        </header>
+
+        <div class="content-scroll">
+          <div style="text-align: center; margin-bottom: 32px; margin-top: 20px;">
+            <i class="ph-fill ph-wallet" style="font-size: 4rem; color: var(--primary); margin-bottom: 16px;"></i>
+            <h3>Current Balance</h3>
+            <h1 style="font-size: 2.5rem; color: var(--text-main); margin-top: 8px;"><i class="ph-fill ph-coin"
+                style="color: #fbbf24;"></i> <span id="wallet-points-display">1000</span></h1>
+          </div>
+
+          <div class="section-title">
+            <h3>Select a Pack</h3>
+          </div>
+
+          <div class="services-grid" style="grid-template-columns: 1fr;">
+            <div class="card"
+              style="display: flex; justify-content: space-between; align-items: center; padding: 20px; cursor: pointer; margin-bottom: 16px; border: 2px solid transparent;"
+              onclick="selectPointsPack(this, 500, 500)">
+              <div>
+                <h3 style="margin-bottom: 4px;">500 Points</h3>
+                <p style="color: var(--text-muted); font-size: 0.9rem;">₹500</p>
+              </div>
+              <i class="ph-fill ph-check-circle pack-check" style="color: var(--border); font-size: 1.5rem;"></i>
+            </div>
+            <div class="card"
+              style="display: flex; justify-content: space-between; align-items: center; padding: 20px; cursor: pointer; margin-bottom: 16px; border: 2px solid transparent;"
+              onclick="selectPointsPack(this, 1000, 950)">
+              <div>
+                <div style="display: flex; gap: 8px; align-items: center;">
+                  <h3 style="margin-bottom: 4px;">1000 Points</h3>
+                  <span
+                    style="background: var(--success-light); color: var(--success); font-size: 0.7rem; padding: 2px 6px; border-radius: 4px; font-weight: 700;">Save
+                    ₹50</span>
+                </div>
+                <p style="color: var(--text-muted); font-size: 0.9rem;">₹950</p>
+              </div>
+              <i class="ph-fill ph-check-circle pack-check" style="color: var(--border); font-size: 1.5rem;"></i>
+            </div>
+            
+            <div class="card custom-pack-card"
+              style="display: flex; flex-direction: column; gap: 12px; padding: 20px; cursor: pointer; border: 2px solid transparent;"
+              onclick="selectCustomPack(this)">
+              <div style="display: flex; justify-content: space-between; align-items: center;">
+                <div>
+                  <h3 style="margin-bottom: 4px;">Custom Pack</h3>
+                  <p style="color: var(--text-muted); font-size: 0.9rem;">Buy more than 1000 points</p>
+                </div>
+                <i class="ph-fill ph-check-circle pack-check" style="color: var(--border); font-size: 1.5rem;"></i>
+              </div>
+              <div style="display: flex; gap: 8px; align-items: center; margin-top: 8px;" onclick="event.stopPropagation()">
+                <input type="number" id="custom-points-input" placeholder="e.g. 1500" min="1001" oninput="updateCustomPrice()"
+                  style="flex: 1; padding: 10px; border-radius: var(--radius-sm); border: 1px solid var(--border); background: var(--surface); color: var(--text-main); outline: none;">
+                <span style="font-weight: 700; color: var(--primary); font-size: 1.2rem; min-width: 60px; text-align: right;" id="custom-price-display">₹0</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="bottom-bar">
+          <button class="btn btn-primary full-width shadow btn-large" id="btn-pay-razorpay"
+            onclick="payWithRazorpay()">Pay ₹500 via Razorpay</button>
+        </div>
+      </div>
+    </section>
+
+  </div>
+  <script src="script.js"></script>
+</body>
+
+</html>

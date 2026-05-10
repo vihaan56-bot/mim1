@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>MIM Partner Portal</title>
+  <script src="https://unpkg.com/@phosphor-icons/web"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --p: #8b5cf6; --pd: #6d28d9; --pl: #ede9fe;
+      --success: #22c55e; --warning: #f59e0b; --danger: #ef4444;
+      --bg: #f1f5f9; --card: #ffffff;
+      --text: #1e293b; --muted: #64748b; --border: #e2e8f0;
+      --radius: 16px; --radius-sm: 10px;
+      --shadow: 0 4px 24px rgba(0,0,0,0.08);
+    }
+    body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--text); min-height: 100vh; }
+    .screen { display: none; min-height: 100vh; }
+    .screen.active { display: block; }
+
+    /* ── SCROLLABLE INNER ── */
+    .scroll-inner { max-width: 480px; margin: 0 auto; padding-bottom: 32px; overflow-x: hidden; }
+
+    /* ── HEADER ── */
+    .maid-header {
+      padding: 48px 24px 72px;
+      background: linear-gradient(135deg, var(--pd), var(--p), #a78bfa);
+      color: #fff; border-bottom-left-radius: 36px; border-bottom-right-radius: 36px;
+      position: relative;
+    }
+    .maid-header::after {
+      content: ''; position: absolute; inset: 0;
+      background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.05'%3E%3Ccircle cx='30' cy='30' r='20'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+      border-bottom-left-radius: 36px; border-bottom-right-radius: 36px;
+    }
+    .maid-header > * { position: relative; z-index: 1; }
+    .header-top { display: flex; justify-content: space-between; align-items: flex-start; }
+    .header-logo { width: 44px; height: 44px; border-radius: 12px; background: rgba(255,255,255,0.2); padding: 4px; backdrop-filter: blur(8px); }
+    .status-pill {
+      display: inline-flex; align-items: center; gap: 6px;
+      background: rgba(255,255,255,0.2); backdrop-filter: blur(8px);
+      padding: 6px 14px; border-radius: 20px; font-size: 0.82rem;
+      font-weight: 600; cursor: pointer; border: none; color: #fff;
+      transition: background 0.2s;
+    }
+    .status-pill:hover { background: rgba(255,255,255,0.3); }
+    .status-dot { width: 8px; height: 8px; border-radius: 50%; }
+    .status-dot.online  { background: #4ade80; box-shadow: 0 0 0 3px rgba(74,222,128,0.3); }
+    .status-dot.offline { background: #f87171; box-shadow: 0 0 0 3px rgba(248,113,113,0.3); }
+
+    /* ── FLOATING CARD ── */
+    .float-card {
+      background: var(--card); border-radius: var(--radius);
+      box-shadow: var(--shadow); margin: -44px 20px 20px;
+      position: relative; z-index: 2; overflow: hidden;
+    }
+    .earnings-grid { display: grid; grid-template-columns: 1fr 1fr; }
+    .earnings-cell { padding: 20px; text-align: center; }
+    .earnings-cell + .earnings-cell { border-left: 1px solid var(--border); }
+    .earnings-label { font-size: 0.75rem; color: var(--muted); font-weight: 500; margin-bottom: 4px; }
+    .earnings-value { font-size: 1.6rem; font-weight: 800; color: var(--text); }
+    .earnings-sub   { font-size: 0.75rem; color: var(--success); font-weight: 600; margin-top: 2px; }
+
+    /* ── SECTION ── */
+    .section { margin: 0 20px 20px; }
+    .section-title { font-size: 0.82rem; font-weight: 700; color: var(--muted);
+                     text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 12px; }
+
+    /* ── CARD ── */
+    .card { background: var(--card); border-radius: var(--radius); box-shadow: var(--shadow); overflow: hidden; }
+
+    /* ── JOB REQUEST CARD ── */
+    .job-card { padding: 16px; border-left: 4px solid var(--p); background: var(--card);
+                border-radius: var(--radius-sm); box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+                margin-bottom: 12px; transition: transform 0.15s; }
+    .job-card:hover { transform: translateY(-2px); }
+    .job-card.accepted { border-left-color: var(--success); }
+    .job-card.declined { border-left-color: var(--muted); opacity: 0.6; }
+    .job-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 10px; }
+    .job-title  { font-size: 1rem; font-weight: 700; }
+    .job-price  { font-size: 1.1rem; font-weight: 800; color: var(--p); white-space: nowrap; }
+    .job-meta   { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+    .job-tag    { display: inline-flex; align-items: center; gap: 4px; font-size: 0.78rem;
+                  color: var(--muted); background: var(--bg); padding: 4px 10px; border-radius: 20px; }
+    .job-actions { display: flex; gap: 8px; }
+    .btn-decline { flex: 1; padding: 10px; border-radius: var(--radius-sm); border: none; cursor: pointer;
+                   background: var(--bg); color: var(--text); font-weight: 600; font-size: 0.85rem; transition: all 0.2s; }
+    .btn-accept  { flex: 2; padding: 10px; border-radius: var(--radius-sm); border: none; cursor: pointer;
+                   background: linear-gradient(135deg, var(--pd), var(--p)); color: #fff;
+                   font-weight: 700; font-size: 0.85rem; transition: all 0.2s; box-shadow: 0 4px 12px rgba(139,92,246,0.4); }
+    .btn-decline:hover { background: #fecaca; color: var(--danger); }
+    .btn-accept:hover  { transform: translateY(-1px); box-shadow: 0 6px 16px rgba(139,92,246,0.5); }
+
+    /* ── CREDITS CARD ── */
+    .credits-card { padding: 20px; }
+    .credits-top  { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
+    .credits-badge { font-size: 2rem; font-weight: 800; color: var(--p); }
+    .progress-bar { height: 8px; background: var(--border); border-radius: 4px; overflow: hidden; }
+    .progress-fill { height: 100%; background: linear-gradient(90deg, var(--pd), var(--p)); border-radius: 4px; transition: width 0.6s; }
+    .btn-redeem {
+      width: 100%; margin-top: 16px; padding: 12px; border-radius: var(--radius-sm); border: none; cursor: pointer;
+      background: linear-gradient(135deg, var(--pd), var(--p)); color: #fff; font-weight: 700;
+      font-size: 0.9rem; letter-spacing: 0.02em; box-shadow: 0 4px 12px rgba(139,92,246,0.4); transition: all 0.2s;
+    }
+    .btn-redeem:hover { transform: translateY(-2px); box-shadow: 0 6px 18px rgba(139,92,246,0.5); }
+    .btn-redeem:disabled { background: var(--border); color: var(--muted); box-shadow: none; transform: none; cursor: not-allowed; }
+
+    /* ── DONATE CARD ── */
+    .donate-card { padding: 20px; }
+    .donate-total { font-size: 2rem; font-weight: 800; color: var(--success); }
+    .donate-inputs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 14px 0; }
+    .amt-chip {
+      padding: 10px 4px; text-align: center; border-radius: var(--radius-sm);
+      border: 2px solid var(--border); font-weight: 700; cursor: pointer; font-size: 0.85rem;
+      transition: all 0.15s;
+    }
+    .amt-chip.selected, .amt-chip:hover { border-color: var(--p); color: var(--p); background: var(--pl); }
+    .custom-input {
+      width: 100%; padding: 12px 14px; border-radius: var(--radius-sm);
+      border: 2px solid var(--border); font-size: 0.95rem; font-family: inherit;
+      transition: border-color 0.2s; outline: none;
+    }
+    .custom-input:focus { border-color: var(--p); }
+    .btn-donate {
+      width: 100%; padding: 14px; border-radius: var(--radius-sm); border: none; cursor: pointer;
+      background: linear-gradient(135deg, #16a34a, var(--success)); color: #fff; font-weight: 700;
+      font-size: 0.95rem; box-shadow: 0 4px 14px rgba(34,197,94,0.4); transition: all 0.2s;
+    }
+    .btn-donate:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(34,197,94,0.5); }
+
+    /* ── EMPTY STATE ── */
+    .empty-state { text-align: center; padding: 40px 20px; }
+    .empty-icon  { font-size: 3rem; color: var(--border); margin-bottom: 12px; }
+    .empty-text  { color: var(--muted); font-size: 0.9rem; }
+
+    /* ── LOGIN ── */
+    .login-wrap  { max-width: 400px; margin: 0 auto; padding: 40px 24px; }
+    .login-logo  { text-align: center; margin-bottom: 32px; }
+    .login-logo img { width: 72px; border-radius: 18px; box-shadow: 0 8px 24px rgba(139,92,246,0.3); }
+    .login-logo h1 { font-size: 1.6rem; font-weight: 800; margin-top: 12px; }
+    .login-logo p  { color: var(--muted); font-size: 0.9rem; margin-top: 4px; }
+    .input-wrap { margin-bottom: 14px; }
+    .input-wrap label { font-size: 0.8rem; font-weight: 600; color: var(--muted); display: block; margin-bottom: 6px; }
+    .inp {
+      width: 100%; padding: 13px 16px; border-radius: var(--radius-sm); border: 2px solid var(--border);
+      font-size: 0.95rem; font-family: inherit; outline: none; transition: border-color 0.2s;
+    }
+    .inp:focus { border-color: var(--p); }
+    .inp-select { appearance: none; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%2364748b' stroke-width='2'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E") no-repeat right 14px center / 16px; }
+    .btn-primary-full {
+      width: 100%; padding: 15px; border-radius: var(--radius-sm); border: none; cursor: pointer;
+      background: linear-gradient(135deg, var(--pd), var(--p)); color: #fff; font-weight: 700;
+      font-size: 1rem; margin-top: 8px; box-shadow: 0 6px 20px rgba(139,92,246,0.4); transition: all 0.2s;
+    }
+    .btn-primary-full:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(139,92,246,0.5); }
+    .err-msg { color: var(--danger); font-size: 0.82rem; margin-top: 8px; text-align: center; min-height: 18px; }
+
+    /* ── FLAT STEP ── */
+    .step-badge { display: inline-block; background: var(--pl); color: var(--p); font-size: 0.75rem; font-weight: 700;
+                  padding: 3px 10px; border-radius: 20px; margin-bottom: 16px; }
+    .flat-preview { margin-top: 12px; background: var(--pl); border-radius: var(--radius-sm); padding: 12px 16px;
+                    font-size: 0.88rem; color: var(--pd); font-weight: 600; display: none; }
+
+    /* ── BOTTOM LOGOUT ── */
+    .logout-wrap { text-align: center; margin-top: 24px; }
+    .btn-logout { background: none; border: none; color: var(--muted); text-decoration: underline;
+                  cursor: pointer; font-size: 0.85rem; }
+
+    /* ── PULSE ANIMATION ── */
+    @keyframes pulse { 0%,100% { opacity:1; } 50% { opacity:0.5; } }
+    .pulse { animation: pulse 2s infinite; }
+
+    /* ── SLIDE UP FADE (sound toast) ── */
+    @keyframes slideUpFade {
+      from { opacity:0; transform: translateX(-50%) translateY(20px); }
+      to   { opacity:1; transform: translateX(-50%) translateY(0); }
+    }
+
+    /* ── SPINNER ── */
+    .spinner { display: inline-block; width: 20px; height: 20px; border: 3px solid var(--border);
+               border-top-color: var(--p); border-radius: 50%; animation: spin 0.7s linear infinite; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+
+    /* ── CHIPS ROW ── */
+    .tag-row { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
+    .service-tag { background: var(--pl); color: var(--pd); font-size: 0.75rem; font-weight: 600;
+                   padding: 3px 10px; border-radius: 20px; }
+  </style>
+</head>
+<body>
+
+<!-- ═══════════════════════════ LOGIN SCREEN ═══════════════════════════ -->
+<section id="screen-login" class="screen active">
+  <div class="login-wrap">
+    <div class="login-logo">
+      <img src="logo.png" alt="MIM Logo">
+      <h1>MIM Partner</h1>
+      <p>Login to your maid account</p>
+    </div>
+
+    <div class="input-wrap">
+      <label>Email Address</label>
+      <input class="inp" type="email" id="login-email" placeholder="you@example.com">
+    </div>
+    <div class="input-wrap">
+      <label>Password</label>
+      <input class="inp" type="password" id="login-password" placeholder="Your password">
+    </div>
+
+    <p class="err-msg" id="login-err"></p>
+    <button class="btn-primary-full" id="btn-login" onclick="submitLogin()">Login</button>
+  </div>
+</section>
+
+
+
+<!-- ═══════════════════════════ DASHBOARD SCREEN ═══════════════════════════ -->
+<section id="screen-dashboard" class="screen">
+  <div class="scroll-inner">
+
+    <!-- Header -->
+    <div class="maid-header">
+      <div class="header-top">
+        <div>
+          <p style="opacity:0.75;font-size:0.85rem;margin-bottom:2px">Welcome back,</p>
+          <h2 id="maid-name" style="font-size:1.5rem;font-weight:800;color:#fff;margin-bottom:14px">Partner</h2>
+          <button class="status-pill" id="status-pill" onclick="toggleStatus()">
+            <span class="status-dot online" id="status-dot"></span>
+            <span id="status-text">Online &amp; Ready</span>
+          </button>
+        </div>
+        <img src="logo.png" class="header-logo" alt="Logo">
+      </div>
+
+    </div>
+
+    <!-- Earnings float card -->
+    <div class="float-card">
+      <div class="earnings-grid">
+        <div class="earnings-cell">
+          <div class="earnings-label">Today's Earnings</div>
+          <div class="earnings-value">₹<span id="today-earnings">0</span></div>
+          <div class="earnings-sub"><i class="ph-bold ph-trend-up"></i> Live</div>
+        </div>
+        <div class="earnings-cell">
+          <div class="earnings-label">Total Earnings</div>
+          <div class="earnings-value">₹<span id="total-earnings">0</span></div>
+          <div class="earnings-sub pulse"><i class="ph ph-circle-half"></i> <span id="jobs-count">0</span> jobs</div>
+        </div>
+      </div>
+      <div style="padding:0 16px 14px;text-align:center">
+        <span style="font-size:0.75rem;color:var(--muted)">Auto-refreshes every 30s &nbsp;·&nbsp;
+          <span id="earnings-timer" style="font-weight:600;color:var(--p)">30s</span>
+        </span>
+      </div>
+    </div>
+
+    <!-- Job Requests -->
+    <div class="section">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px">
+        <span class="section-title" style="margin:0">New Requests</span>
+        <div style="display:flex;align-items:center;gap:8px">
+          <span style="font-size:0.75rem;color:var(--muted)">refreshes in <strong id="req-timer">15s</strong></span>
+          <button onclick="loadRequests()" style="background:var(--pl);border:none;border-radius:8px;padding:6px 10px;color:var(--p);font-size:0.78rem;font-weight:700;cursor:pointer">
+            <i class="ph ph-arrows-clockwise"></i> Refresh
+          </button>
+        </div>
+      </div>
+      <div id="requests-list"><div class="empty-state"><div class="spinner"></div></div></div>
+    </div>
+
+
+    <div class="logout-wrap">
+      <button class="btn-logout" onclick="logout()">Logout</button>
+    </div>
+  </div>
+</section>
+
+<!-- Razorpay SDK -->
+<script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+
+<!-- ═══════════════════════════ WORK IN PROGRESS (MAID) ═══════════════════════ -->
+<section id="screen-work-maid" class="screen" style="background:#f1f5f9">
+  <div class="scroll-inner">
+
+    <!-- Header -->
+    <div class="maid-header">
+      <div class="header-top">
+        <div>
+          <p style="opacity:0.75;font-size:0.85rem;margin-bottom:2px">Job in Progress</p>
+          <h2 style="font-size:1.4rem;font-weight:800;color:#fff;margin-bottom:0">Work Screen</h2>
+        </div>
+        <img src="logo.png" class="header-logo" alt="Logo">
+      </div>
+    </div>
+
+    <!-- Job details card -->
+    <div class="float-card" style="margin:-32px 16px 16px;border-radius:16px;padding:20px">
+      <div style="margin-bottom:12px">
+        <div style="font-size:0.75rem;color:var(--muted);font-weight:600;text-transform:uppercase;letter-spacing:0.06em">Customer</div>
+        <div style="font-size:1.05rem;font-weight:700;color:var(--text)" id="wm-customer-name">—</div>
+      </div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:12px">
+        <div>
+          <div style="font-size:0.72rem;color:var(--muted);font-weight:600">Building</div>
+          <div style="font-size:0.95rem;font-weight:700" id="wm-building">—</div>
+        </div>
+        <div>
+          <div style="font-size:0.72rem;color:var(--muted);font-weight:600">Flat No.</div>
+          <div style="font-size:0.95rem;font-weight:700" id="wm-flat">—</div>
+        </div>
+      </div>
+      <div style="margin-bottom:8px">
+        <div style="font-size:0.72rem;color:var(--muted);font-weight:600">Services</div>
+        <div style="font-size:0.95rem;font-weight:700" id="wm-services">—</div>
+      </div>
+      <div style="display:flex;justify-content:space-between;align-items:center;background:var(--pl);border-radius:10px;padding:12px 16px;margin-top:8px">
+        <span style="font-size:0.8rem;color:var(--pd);font-weight:600">Earnings (after OTP)</span>
+        <span style="font-size:1.4rem;font-weight:900;color:var(--p)">&#8377;<span id="wm-price">0</span></span>
+      </div>
+    </div>
+
+    <!-- Report wrong info -->
+    <div class="section">
+      <div class="card" style="padding:16px">
+        <div style="display:flex;justify-content:space-between;align-items:center">
+          <div>
+            <div style="font-weight:700;font-size:0.95rem">Wrong Info?</div>
+            <div style="font-size:0.8rem;color:var(--muted)">Report if customer details are incorrect</div>
+          </div>
+          <button onclick="reportWrongInfo()" style="background:#fef2f2;color:#ef4444;border:none;border-radius:10px;padding:8px 14px;font-weight:700;font-size:0.82rem;cursor:pointer">
+            <i class="ph ph-flag"></i> Report
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- OTP Entry & End Job -->
+    <div class="section">
+      <div class="section-title">Complete Job</div>
+      <div class="card" style="padding:20px">
+        <p style="font-size:0.85rem;color:var(--muted);margin-bottom:14px">Ask the customer for their 4-digit OTP to complete the job and credit your earnings.</p>
+        <div class="input-wrap">
+          <label style="font-size:0.78rem;color:var(--muted);font-weight:600;display:block;margin-bottom:6px">Enter Customer OTP</label>
+          <input class="inp" type="number" id="wm-otp-input" placeholder="e.g. 4821" maxlength="4"
+                 oninput="this.value=this.value.slice(0,4)"
+                 style="font-size:1.5rem;font-weight:700;letter-spacing:8px;text-align:center;width:100%;border:2px solid var(--border);border-radius:12px;padding:14px;outline:none;background:var(--bg)">
+        </div>
+        <p class="err-msg" id="wm-otp-err" style="color:#ef4444;font-size:0.82rem;margin-top:8px"></p>
+        <button onclick="endJob()" id="btn-end-job"
+          style="width:100%;margin-top:16px;padding:14px;border-radius:12px;border:none;cursor:pointer;background:linear-gradient(135deg,#22c55e,#16a34a);color:#fff;font-weight:800;font-size:1rem;box-shadow:0 4px 16px rgba(34,197,94,0.4)">
+          <i class="ph-bold ph-check-circle"></i> End Job &amp; Collect Payment
+        </button>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<script src="maids.js"></script>
+</body>
+</html>

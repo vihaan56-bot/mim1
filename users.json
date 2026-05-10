@@ -1,0 +1,45 @@
+[
+  {
+    "id": "1778148668043",
+    "email": "alokaiml.training@gmail.com",
+    "name": "Alok 2",
+    "age": 22,
+    "role": "maid",
+    "passwordHash": "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92",
+    "createdAt": "2026-05-07T10:11:08.044Z",
+    "points": 1000,
+    "referralCode": "68D075"
+  },
+  {
+    "id": "1778345007438",
+    "email": "maidsinminutes.support@gmail.com",
+    "name": "Vihaan JI Srivas",
+    "age": 29,
+    "role": "user",
+    "gender": null,
+    "skills": [],
+    "passwordHash": "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92",
+    "points": 1761,
+    "referralCode": "A990E4",
+    "createdAt": "2026-05-09T16:43:27.440Z"
+  },
+  {
+    "id": "1778347378435",
+    "email": "alok.jkit@gmail.com",
+    "name": "Vihaan Ji",
+    "age": 34,
+    "role": "maid",
+    "gender": "Female",
+    "skills": [
+      "Cleaning",
+      "Cooking"
+    ],
+    "passwordHash": "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92",
+    "points": 0,
+    "referralCode": "90DAE8",
+    "building": null,
+    "flatNo": null,
+    "earnings": 580,
+    "createdAt": "2026-05-09T17:22:58.450Z"
+  }
+]
